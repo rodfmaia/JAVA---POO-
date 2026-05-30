@@ -10,7 +10,7 @@ public class PrimeiraClasseJava {
 		System.out.println("Meu priemiro programa em Java - do Curso Formacao Java Web");
 		System.out.println("Java e orientado a Objetos");
 		
-		
+		/*O valor padrao sempre sera Zerp*/
 		int numero;
 		int numero2 = 0;
 		
