@@ -15,7 +15,7 @@ public class PrimeiraClasseJava {
 	
 	String saida = "meu nome e: " + nome + " " + "Cpf: " +  cpf + " "+ "telefone: " +telefone + " " + "endereco: " + endereco + " " + "idade: " + idade;
 	
-	System.out.println(saida);
+	System.out.println(saida); asdasd
 	
 	}
 }
