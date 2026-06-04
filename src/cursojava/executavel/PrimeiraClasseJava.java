@@ -13,20 +13,26 @@ public class PrimeiraClasseJava {
 
 		media = (nota1 + nota2 + nota3 + nota4) / 4;
 
-		/*Operacoes logicas aninhadas: sao operacoes dentro de operacoes*/
-		
-		if(media >= 50) {
-			if(media >= 70) {
-				if(media >=90) {
-				System.out.println("Aluno aprovado direto - Parabens: " + media);
-				}else {
-					System.out.println("Aluno aprovado direto: " + media);
-				}
-			}else {
-				System.out.println("Aluno em Recuperacao: " + media);
-			}
-		}else {
-			System.out.println("Aluno Reprovado direto: " + media);
+		/* SWITCH CASE: OPERACOES EXATAS */
+		int dia = 3;
+
+		switch (dia) {
+		case 1:
+			System.out.println("Domingo");
+			break;
+
+		case 2:
+			System.out.println("Segunda");
+			break;
+
+		case 3:
+			System.out.println("Terca");
+			break;
+
+		default:
+			System.out.println("Outro dia qualquer ");
+			break;
 		}
+
 	}
 }
