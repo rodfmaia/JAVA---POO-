@@ -27,7 +27,7 @@ public class PrimeiraClasseJava {
 		
 		String saidaResultado;
 		
-		saidaResultado = media >= 70 ? "Aluno aprovado" : "Aluno Reprovado" ;
+		saidaResultado = media >= 70 ? "Aluno aprovado" : (media >= 40 && media <= 69) ? "Aluno em Recuperacao" : "Reprovado" ;
 		System.out.println(saidaResultado); 
 	}
 }
