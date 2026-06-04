@@ -13,13 +13,21 @@ public class PrimeiraClasseJava {
 
 		media = (nota1 + nota2 + nota3 + nota4) / 4;
 
+		/*Condicoes logicas com if e else*/
+		/*
 		if (media >= 70) {
 			System.out.println("Aluno foi aprovado: " + media);
 		} else if (media >= 40 && media <= 69) {
 			System.out.println("Aluno em recuperacao: " + media);
 		} else {
 			System.out.println("aluno reprovado: " + media);
-		}
+		}*/
 
+			/*Operadores ternarios sao para micro validacoes*/
+		
+		String saidaResultado;
+		
+		saidaResultado = media >= 70 ? "Aluno aprovado" : "Aluno Reprovado" ;
+		System.out.println(saidaResultado); 
 	}
 }
