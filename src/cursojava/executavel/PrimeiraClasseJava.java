@@ -4,22 +4,14 @@ public class PrimeiraClasseJava {
 
 	/* Main e um metodo auto executavel em java */
 	public static void main(String[] args) {
-
-		/* Estrutura de repeticao while */
-
-		int numero = 0;
-		int numero2 = 0;
-
-		while (numero <= 10) { /* Verifica e depois executa o codigo */
-			System.out.println("O numero atual e: " + numero);
-			numero++; /*Precisa colocar o incremento na variavel para que ele nao caia em loop infinito*/
+		
+		/*Estrutura de repeticao FOR*/
+		
+		for (int num = 0; num <= 10; num++) { /*posso declarar a variavel dentro dos parenteses (), logo em seguida definir a quantidade de repeticoes e colocar o incremento*/
+			System.out.println("O numero atual e: " + num);
 		}
-
-		/*------------------------------------*/
-
-		do { /* Primeiro executa e depois verifica */
-			System.out.println("O numero atual e: " + numero2);
-			numero2++; /*Precisa colocar o incremento na variavel para que ele nao caia em loop infinito*/
-		} while (numero2 <= 10);
+		for (int num2 = 10; num2 >= 0; num2--) { /*usando FOR para fazer contagem regressiva*/
+			System.out.println("O numero atual e: " + num2);
+		}
 	}
 }
