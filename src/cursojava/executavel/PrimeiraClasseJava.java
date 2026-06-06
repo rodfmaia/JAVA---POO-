@@ -20,10 +20,14 @@ public class PrimeiraClasseJava {
 		int resposta = JOptionPane.showConfirmDialog(null, "Deseja ver o resultado da divisao?");
 		if(resposta == 0) {
 			JOptionPane.showMessageDialog(null, "Divisao para as pessoas deu: " + divisao);
+		}else {
+			JOptionPane.showMessageDialog(null, "Nao quis ver o resultado");
 		}
 		resposta = JOptionPane.showConfirmDialog(null, "Deseja ver o resto da divisao?");
 		if(resposta == 0) {
 			JOptionPane.showMessageDialog(null, "Resto de Divisao para as pessoas deu: " + resto);
+		}else {
+			JOptionPane.showMessageDialog(null, "Nao quis ver o resultado");
 		}
 	}
 }
