@@ -8,7 +8,7 @@ public class PrimeiraClasseJava {
 		/* MODULO: resto da divisao (%) */
 		double carro = 9;
 		double pessoa = 2;
-		double resto = carro % pessoa;
+		double resto = carro % pessoa; /*Posso usar o 'mod' ao inves do '%' */
 		
 		System.out.println("Sobraram exatamente: " + resto + " carros.");
 	}
