@@ -17,7 +17,13 @@ public class PrimeiraClasseJava {
 		
 		int resto = (int) (carroNumero % pessoasNumero);
 		
-		
-		JOptionPane.showMessageDialog(null, "Divisao para pessoas deu: " + divisao + " carros, e sobrou: " + resto + " carros");
+		int resposta = JOptionPane.showConfirmDialog(null, "Deseja ver o resultado da divisao?");
+		if(resposta == 0) {
+			JOptionPane.showMessageDialog(null, "Divisao para as pessoas deu: " + divisao);
+		}
+		resposta = JOptionPane.showConfirmDialog(null, "Deseja ver o resto da divisao?");
+		if(resposta == 0) {
+			JOptionPane.showMessageDialog(null, "Resto de Divisao para as pessoas deu: " + resto);
+		}
 	}
 }
