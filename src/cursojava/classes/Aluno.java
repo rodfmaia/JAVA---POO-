@@ -4,8 +4,8 @@ package cursojava.classes;
 public class Aluno {
 
 	/* Atributos do Aluno */
-	String nome;
-	int idade;
+	public String nome;
+	public int idade;
 	String dataNascimento;
 	String registroGeral;
 	String numeroCpf;

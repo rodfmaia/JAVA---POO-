@@ -10,6 +10,13 @@ public class PrimeiraClasseJava {
 		/* new Aluno() e uma instancia (criacao de objeto) */
 		/* aluno1 e uma referencia par ao objeto aluno */
 		Aluno aluno1 = new Aluno();/* Aqui sera o Joao */
+		aluno1.nome = "Joao";
+		aluno1.idade = 50;
+		
+		System.out.println("Nome do aluno 1 e: " + aluno1.nome);
+		System.out.println("Idade do aluno 1 e: " + aluno1.idade);
+		
+		
 
 		Aluno aluno2 = new Aluno();/* Aqui sera o Pedro */
 
