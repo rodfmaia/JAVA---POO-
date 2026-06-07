@@ -7,7 +7,8 @@ public class PrimeiraClasseJava {
 	/* Main e um metodo auto executavel em java */
 	public static void main(String[] args) {
 
-		/* Ojeto real na memoria */
+		/* new Aluno() e uma instancia (criacao de objeto) */
+		/* aluno1 e uma referencia par ao objeto aluno */
 		Aluno aluno1 = new Aluno();/* Aqui sera o Joao */
 
 		Aluno aluno2 = new Aluno();/* Aqui sera o Pedro */

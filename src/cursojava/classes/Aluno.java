@@ -3,6 +3,7 @@ package cursojava.classes;
 /*Essa e nossa Classe/Objeto que representa o Aluno*/
 public class Aluno {
 
+	/* Atributos do Aluno */
 	String nome;
 	int idade;
 	String dataNascimento;
@@ -21,6 +22,7 @@ public class Aluno {
 	public Aluno(String nomePadrao) { /* Construtor */
 		nome = nomePadrao;
 	}
+
 	public Aluno(String nomePadrao, int idadePadrao) {
 		nome = nomePadrao;
 		idade = idadePadrao;
