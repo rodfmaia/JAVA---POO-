@@ -9,15 +9,28 @@ public class PrimeiraClasseJava {
 
 		/* new Aluno() e uma instancia (criacao de objeto) */
 		/* aluno1 e uma referencia par ao objeto aluno */
-		Aluno aluno1 = new Aluno();/* Aqui sera o Joao */
-		aluno1.nome = "Joao";
-		aluno1.idade = 50;
+		Aluno aluno1 = new Aluno();
+		aluno1.setNome("Joao");
+		aluno1.setIdade(50);
+		aluno1.setDataNascimento("05/10/2000");
+		aluno1.setRegistroGeral("11111111");
+		aluno1.setNumeroCpf("111.222.333-44");
+		aluno1.setNomeMae("Maria");
+		aluno1.setNomePai("jose");
+		aluno1.setDataMatricula("10/02/2005");
+		aluno1.setSerieMatriculado("5");
 		
-		System.out.println("Nome do aluno 1 e: " + aluno1.nome);
-		System.out.println("Idade do aluno 1 e: " + aluno1.idade);
+		System.out.println("Nome e igual: " + aluno1.getNome());
+		System.out.println("Idade e igual: " + aluno1.getIdade());
+		System.out.println("Data de nascimento e igual: " + aluno1.getDataNascimento());
+		System.out.println("Registro geral: " + aluno1.getRegistroGeral());
+		System.out.println("CPF: " + aluno1.getNumeroCpf());
+		System.out.println("Nome da mae e igual: " + aluno1.getNomeMae());
+		System.out.println("Nome do pai e igual: " + aluno1.getNomePai());
+		System.out.println("Data Natricula: " + aluno1.getDataMatricula());
+		System.out.println("Serie: " + aluno1.getSerieMatriculado());
 		
 		
-
 		Aluno aluno2 = new Aluno();/* Aqui sera o Pedro */
 
 		Aluno aluno3 = new Aluno();/* Aqui sera o Rodrigho */
