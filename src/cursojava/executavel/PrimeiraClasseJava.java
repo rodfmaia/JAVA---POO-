@@ -8,7 +8,7 @@ public class PrimeiraClasseJava {
 	public static void main(String[] args) {
 
 		/* new Aluno() e uma instancia (criacao de objeto) */
-		/* aluno1 e uma referencia par ao objeto aluno */
+		/* aluno1 e uma referencia para o objeto aluno */
 		Aluno aluno1 = new Aluno();
 		aluno1.setNome("Joao");
 		aluno1.setIdade(50);
