@@ -18,8 +18,7 @@ public class Aluno {
 	double nota2;
 	double nota3;
 	double nota4;
-	
-	
+
 	public Aluno() { /* Cria os dados na memoria - Sendo padrao do Java */
 
 	}
@@ -39,10 +38,13 @@ public class Aluno {
 
 	/* Recebe dados */
 	public void setNome(String nome) {
-		this.nome = nome; /* this estabelecer qual e o atributo do objeto (no caso de variaveis com nome igual)*/
+		this.nome = nome; /*
+							 * this estabelecer qual e o atributo do objeto (no caso de variaveis com nome
+							 * igual)
+							 */
 	}
-	
-	/*Resgata o dado e retorna o nome*/
+
+	/* Resgata o dado e retorna o nome */
 	public String getNome() {
 		return nome;
 	}
@@ -150,10 +152,10 @@ public class Aluno {
 	public void setNota4(double nota4) {
 		this.nota4 = nota4;
 	}
-	
-	/*Metodo que retorna a media do aluno*/
+
+	/* Metodo que retorna a media do aluno */
 	public double getMediaNota() {
 		return (nota1 + nota2 + nota3 + nota4) / 4;
 	}
-	
+
 }
