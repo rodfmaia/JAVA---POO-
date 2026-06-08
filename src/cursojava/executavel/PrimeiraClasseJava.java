@@ -35,6 +35,8 @@ public class PrimeiraClasseJava {
 		System.out.println("Data Natricula: " + aluno1.getDataMatricula());
 		System.out.println("Serie: " + aluno1.getSerieMatriculado());
 		System.out.println("Media das notas: " + aluno1.getMediaNota());
+		System.out.println("Resultado = " + (aluno1.getAlunoAprovado() ? "Aprovado" : "Reprovado"));
+		System.out.println("Resultado 2 = " + aluno1.getAlunoAprovado2());
 
 		Aluno aluno2 = new Aluno();/* Aqui sera o Pedro */
 

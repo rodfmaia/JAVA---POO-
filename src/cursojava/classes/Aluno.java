@@ -158,4 +158,21 @@ public class Aluno {
 		return (nota1 + nota2 + nota3 + nota4) / 4;
 	}
 
+	/* Metodo que retorna true para aprovado e false para reprovado */
+	public boolean getAlunoAprovado() {
+		double media = this.getMediaNota();
+		if (media >= 70) {
+			return true;
+		} else
+			return false;
+	}
+
+	/* Meteodo que retorna uma string dizendo se esta aprovado ou reprovado */
+	public String getAlunoAprovado2() {
+		double media = this.getMediaNota();
+		if (media >= 70) {
+			return "Aluno aprovado";
+		} else
+			return "Aluno reprovado";
+	}
 }
