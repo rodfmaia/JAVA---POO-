@@ -9,6 +9,7 @@ public class PrimeiraClasseJava {
 
 		/* new Aluno() e uma instancia (criacao de objeto) */
 		/* aluno1 e uma referencia para o objeto aluno */
+		/*Aluno e uma variavel de referencia criado na classe (MOLDE)*/
 		Aluno aluno1 = new Aluno();
 		aluno1.setNome("Joao");
 		aluno1.setIdade(50);
@@ -19,6 +20,10 @@ public class PrimeiraClasseJava {
 		aluno1.setNomePai("jose");
 		aluno1.setDataMatricula("10/02/2005");
 		aluno1.setSerieMatriculado("5");
+		aluno1.setNota1(90);
+		aluno1.setNota2(80.8);
+		aluno1.setNota3(70.9);
+		aluno1.setNota4(90.7);
 		
 		System.out.println("Nome e igual: " + aluno1.getNome());
 		System.out.println("Idade e igual: " + aluno1.getIdade());
@@ -29,6 +34,7 @@ public class PrimeiraClasseJava {
 		System.out.println("Nome do pai e igual: " + aluno1.getNomePai());
 		System.out.println("Data Natricula: " + aluno1.getDataMatricula());
 		System.out.println("Serie: " + aluno1.getSerieMatriculado());
+		System.out.println("Media das notas: " + aluno1.getMediaNota());
 		
 		
 		Aluno aluno2 = new Aluno();/* Aqui sera o Pedro */
