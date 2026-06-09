@@ -12,7 +12,7 @@ public class PrimeiraClasseJava {
 		/* new Aluno() e uma instancia (criacao de objeto) */
 		/* aluno1 e uma referencia para o objeto aluno */
 		/* Aluno e uma variavel de referencia criado na classe (MOLDE) */
-		
+		/*
 		String nome = JOptionPane.showInputDialog("Qual o nome do aluno?");
 		String idade = JOptionPane.showInputDialog("Qual a idade?");
 		String dataNascimento = JOptionPane.showInputDialog("Data de Nascimento:");
@@ -41,11 +41,25 @@ public class PrimeiraClasseJava {
 		aluno1.setNota2(Double.parseDouble(nota2));
 		aluno1.setNota3(Double.parseDouble(nota3));
 		aluno1.setNota4(Double.parseDouble(nota4));
-
+		*/
 		
-		System.out.println(aluno1.toString()); /* Descricao do Objeto na memoria */
-		System.out.println("Media do aluno= " + aluno1.getMediaNota());
-		System.out.println("Resultado= " + aluno1.getAlunoAprovado());
+		/*System.out.println(aluno1.toString()); /* Descricao do Objeto na memoria */
+		/*System.out.println("Media do aluno= " + aluno1.getMediaNota());
+		System.out.println("Resultado= " + aluno1.getAlunoAprovado());*/
+		
+		/*Equals e hashcode (Diferenciar e comparar Objetos) */
+		
+		Aluno aluno1 = new Aluno();
+		aluno1.setNome("Rod");
+		
+		Aluno aluno2 = new Aluno();
+		aluno2.setNome("Rod");
+		
+		if (aluno1.equals(aluno2)) {
+			System.out.println("Alunos sao iguais");
+		}else {
+			System.out.println("Alunos nao sao iguais");
+		}
 		
 	}
 }
