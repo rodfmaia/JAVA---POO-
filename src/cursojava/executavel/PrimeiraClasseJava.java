@@ -42,25 +42,10 @@ public class PrimeiraClasseJava {
 		aluno1.setNota3(Double.parseDouble(nota3));
 		aluno1.setNota4(Double.parseDouble(nota4));
 
-		System.out.println("Nome e igual: " + aluno1.getNome());
-		System.out.println("Idade e igual: " + aluno1.getIdade());
-		System.out.println("Data de nascimento e igual: " + aluno1.getDataNascimento());
-		System.out.println("Registro geral: " + aluno1.getRegistroGeral());
-		System.out.println("CPF: " + aluno1.getNumeroCpf());
-		System.out.println("Nome da mae e igual: " + aluno1.getNomeMae());
-		System.out.println("Nome do pai e igual: " + aluno1.getNomePai());
-		System.out.println("Data Natricula: " + aluno1.getDataMatricula());
-		System.out.println("Serie: " + aluno1.getSerieMatriculado());
-		System.out.println("Media das notas: " + aluno1.getMediaNota());
-		System.out.println("Resultado = " + (aluno1.getAlunoAprovado() ? "Aprovado" : "Reprovado"));
-		System.out.println("Resultado 2 = " + aluno1.getAlunoAprovado2());
-
-		Aluno aluno2 = new Aluno();/* Aqui sera o Pedro */
-
-		Aluno aluno3 = new Aluno();/* Aqui sera o Rodrigho */
-
-		Aluno aluno4 = new Aluno("Maria"); /* Objeto sempre tera por padrao o nome Maria */
-
-		Aluno aluno5 = new Aluno("Jose", 50); /* Definindo o nome e a idade do Jose, usando o construtor definido */
+		
+		System.out.println(aluno1.toString()); /* Descricao do Objeto na memoria */
+		System.out.println("Media do aluno= " + aluno1.getMediaNota());
+		System.out.println("Resultado= " + aluno1.getAlunoAprovado());
+		
 	}
 }
