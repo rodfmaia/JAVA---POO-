@@ -12,7 +12,7 @@ public class PrimeiraClasseJava {
 		/* new Aluno() e uma instancia (criacao de objeto) */
 		/* aluno1 e uma referencia para o objeto aluno */
 		/* Aluno e uma variavel de referencia criado na classe (MOLDE) */
-		/*
+		
 		String nome = JOptionPane.showInputDialog("Qual o nome do aluno?");
 		String idade = JOptionPane.showInputDialog("Qual a idade?");
 		String dataNascimento = JOptionPane.showInputDialog("Data de Nascimento:");
@@ -22,9 +22,13 @@ public class PrimeiraClasseJava {
 		String nomepai = JOptionPane.showInputDialog("Nome do pai: ");
 		String dataMatricula = JOptionPane.showInputDialog("data da matricula: ");
 		String seriematriculado = JOptionPane.showInputDialog("Serie do aluno: ");
+		String disciplina1 = JOptionPane.showInputDialog("Qual e a disciplina 1");
 		String nota1 = JOptionPane.showInputDialog("Qual e a primeira nota do aluno?");
+		String disciplina2 = JOptionPane.showInputDialog("Qual e a disciplina 2");
 		String nota2 = JOptionPane.showInputDialog("Qual e a segunda nota do aluno?");
+		String disciplina3 = JOptionPane.showInputDialog("Qual e a disciplina 3");
 		String nota3 = JOptionPane.showInputDialog("Qual e a terceira nota do aluno?");
+		String disciplina4 = JOptionPane.showInputDialog("Qual e a disciplina 4");
 		String nota4 = JOptionPane.showInputDialog("Qual e a quarta nota do aluno?");
 		
 		Aluno aluno1 = new Aluno();
@@ -37,30 +41,22 @@ public class PrimeiraClasseJava {
 		aluno1.setNomePai(nomepai);
 		aluno1.setDataMatricula(dataMatricula);
 		aluno1.setSerieMatriculado(seriematriculado);
+		
 		aluno1.setNota1(Double.parseDouble(nota1));
 		aluno1.setNota2(Double.parseDouble(nota2));
 		aluno1.setNota3(Double.parseDouble(nota3));
 		aluno1.setNota4(Double.parseDouble(nota4));
-		*/
 		
-		/*System.out.println(aluno1.toString()); /* Descricao do Objeto na memoria */
-		/*System.out.println("Media do aluno= " + aluno1.getMediaNota());
-		System.out.println("Resultado= " + aluno1.getAlunoAprovado());*/
+		aluno1.setDisciplina1(disciplina1);
+		aluno1.setDisciplina2(disciplina2);
+		aluno1.setDisciplina3(disciplina3);
+		aluno1.setDisciplina4(disciplina4);
 		
-		/*Equals e hashcode (Diferenciar e comparar Objetos) */
+		System.out.println(aluno1.toString()); /* Descricao do Objeto na memoria */
+		System.out.println("Media do aluno= " + aluno1.getMediaNota());
+		System.out.println("Resultado= " + aluno1.getAlunoAprovado());
 		
-		Aluno aluno1 = new Aluno();
-		aluno1.setNome("Rod");
-		aluno1.setNome("123");
-		Aluno aluno2 = new Aluno();
-		aluno2.setNome("Rod");
-		aluno2.setNome("345");
 		
-		if (aluno1.equals(aluno2)) {
-			System.out.println("Alunos sao iguais");
-		}else {
-			System.out.println("Alunos nao sao iguais");
-		}
 		
 	}
 }
