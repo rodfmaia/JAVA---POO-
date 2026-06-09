@@ -51,9 +51,10 @@ public class PrimeiraClasseJava {
 		
 		Aluno aluno1 = new Aluno();
 		aluno1.setNome("Rod");
-		
+		aluno1.setNome("123");
 		Aluno aluno2 = new Aluno();
 		aluno2.setNome("Rod");
+		aluno2.setNome("345");
 		
 		if (aluno1.equals(aluno2)) {
 			System.out.println("Alunos sao iguais");
