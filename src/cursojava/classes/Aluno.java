@@ -7,7 +7,7 @@ import java.util.Objects;
 /*Essa e nossa Classe/Objeto que representa o Aluno*/
 public class Aluno {
 
-	/* Atributos do Aluno */ 
+	/* Atributos do Aluno */
 	String nome;
 	int idade;
 	String dataNascimento;
@@ -18,16 +18,16 @@ public class Aluno {
 	String dataMatricula;
 	String nomeEscola;
 	String serieMatriculado;
-	
+
 	List<Disciplina> disciplinas = new ArrayList<Disciplina>();
-	
+
 	public void setDisciplinas(List<Disciplina> disciplinas) {
 		this.disciplinas = disciplinas;
 	}
+
 	public List<Disciplina> getDisciplinas() {
 		return disciplinas;
 	}
-	
 
 	/* Metodos SETTERS E GETTERS do Objeto */
 	/* SETT e para adicionar ou receber dados para os atributos */
@@ -119,9 +119,9 @@ public class Aluno {
 	}
 
 	public double getMediaNota() {
-		
+
 		double somaNotas = 0.0;
-		
+
 		for (Disciplina disciplina : disciplinas) {
 			somaNotas += disciplina.getNota();
 		}
@@ -131,22 +131,26 @@ public class Aluno {
 	/* Metodo que retorna true para aprovado e false para reprovado */
 	public boolean getAlunoAprovado() {
 		double media = this.getMediaNota();
-		if (media >= 70) {
+		if (media >= 70) {/* Aprovado */
 			return true;
 		} else
-			return false;
+			return false; /* Reprovado */
 	}
 
 	/* Meteodo que retorna uma string dizendo se esta aprovado ou reprovado */
 	public String getAlunoAprovado2() {
 		double media = this.getMediaNota();
-		if (media >= 70) {
-			return "Aluno aprovado";
-		} else
-			return "Aluno reprovado";
-	}
+		if (media >= 50) {
+			if (media >= 70) {
+				return "Aluno aprovado";
+			} else {
+				return "Aluno em recuperação";
+			}
 
-	
+		} else {
+			return "Aluno reprovado";
+		}
+	}
 
 	@Override
 	public String toString() {
@@ -155,6 +159,7 @@ public class Aluno {
 				+ ", dataMatricula=" + dataMatricula + ", nomeEscola=" + nomeEscola + ", serieMatriculado="
 				+ serieMatriculado + "]";
 	}
+
 	@Override
 	public int hashCode() {
 		return Objects.hash(nome, numeroCpf);
@@ -172,7 +177,4 @@ public class Aluno {
 		return Objects.equals(nome, other.nome) && Objects.equals(numeroCpf, other.numeroCpf);
 	}
 
-	
-	
-	
 }
