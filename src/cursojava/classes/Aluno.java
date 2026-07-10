@@ -7,7 +7,7 @@ import java.util.Objects;
 /*Essa e nossa Classe/Objeto que representa o Aluno*/
 public class Aluno {
 
-	/* Atributos do Aluno */
+	/* Atributos do Aluno */ 
 	String nome;
 	int idade;
 	String dataNascimento;
@@ -19,7 +19,7 @@ public class Aluno {
 	String nomeEscola;
 	String serieMatriculado;
 	
-	List<Disciplina>disciplinas = new ArrayList<Disciplina>();
+	List<Disciplina> disciplinas = new ArrayList<Disciplina>();
 	
 	public void setDisciplinas(List<Disciplina> disciplinas) {
 		this.disciplinas = disciplinas;
@@ -27,18 +27,7 @@ public class Aluno {
 	public List<Disciplina> getDisciplinas() {
 		return disciplinas;
 	}
-	public Aluno() { /* Cria os dados na memoria - Sendo padrao do Java */
-
-	}
-
-	public Aluno(String nomePadrao) { /* Construtor */
-		nome = nomePadrao;
-	}
-
-	public Aluno(String nomePadrao, int idadePadrao) {
-		nome = nomePadrao;
-		idade = idadePadrao;
-	}
+	
 
 	/* Metodos SETTERS E GETTERS do Objeto */
 	/* SETT e para adicionar ou receber dados para os atributos */
@@ -130,7 +119,13 @@ public class Aluno {
 	}
 
 	public double getMediaNota() {
-		return 0;
+		
+		double somaNotas = 0.0;
+		
+		for (Disciplina disciplina : disciplinas) {
+			somaNotas += disciplina.getNota();
+		}
+		return somaNotas / disciplinas.size();
 	}
 
 	/* Metodo que retorna true para aprovado e false para reprovado */

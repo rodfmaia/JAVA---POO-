@@ -1,7 +1,8 @@
 package cursojava.classes;
 
 import java.util.Objects;
-/*Essa classe disciplica servira para todos os Objetos e instancias de notas e materias*/
+
+/*Essa classe disciplina servira para todos os Objetos e instancias de notas e materias*/
 public class Disciplina {
 
 	double nota;
@@ -10,7 +11,6 @@ public class Disciplina {
 	public double getNota() {
 		return nota;
 	}
-
 	public void setNota(double nota) {
 		this.nota = nota;
 	}

@@ -3,6 +3,7 @@ package cursojava.executavel;
 import javax.swing.JOptionPane;
 
 import cursojava.classes.Aluno;
+import cursojava.classes.Disciplina;
 
 public class PrimeiraClasseJava {
 
@@ -11,7 +12,6 @@ public class PrimeiraClasseJava {
 
 		/* new Aluno() e uma instancia (criacao de objeto) */
 		/* aluno1 e uma referencia para o objeto aluno */
-		/* Aluno e uma variavel de referencia criado na classe (MOLDE) */
 		
 		String nome = JOptionPane.showInputDialog("Qual o nome do aluno?");
 		String idade = JOptionPane.showInputDialog("Qual a idade?");
@@ -22,15 +22,8 @@ public class PrimeiraClasseJava {
 		String nomepai = JOptionPane.showInputDialog("Nome do pai: ");
 		String dataMatricula = JOptionPane.showInputDialog("data da matricula: ");
 		String seriematriculado = JOptionPane.showInputDialog("Serie do aluno: ");
-		String disciplina1 = JOptionPane.showInputDialog("Qual e a disciplina 1");
-		String nota1 = JOptionPane.showInputDialog("Qual e a primeira nota do aluno?");
-		String disciplina2 = JOptionPane.showInputDialog("Qual e a disciplina 2");
-		String nota2 = JOptionPane.showInputDialog("Qual e a segunda nota do aluno?");
-		String disciplina3 = JOptionPane.showInputDialog("Qual e a disciplina 3");
-		String nota3 = JOptionPane.showInputDialog("Qual e a terceira nota do aluno?");
-		String disciplina4 = JOptionPane.showInputDialog("Qual e a disciplina 4");
-		String nota4 = JOptionPane.showInputDialog("Qual e a quarta nota do aluno?");
-		
+		String nomeescola = JOptionPane.showInputDialog("Qual é o nome da escola?");
+				
 		Aluno aluno1 = new Aluno();
 		aluno1.setNome(nome);
 		aluno1.setIdade(Integer.valueOf(idade));
@@ -41,12 +34,28 @@ public class PrimeiraClasseJava {
 		aluno1.setNomePai(nomepai);
 		aluno1.setDataMatricula(dataMatricula);
 		aluno1.setSerieMatriculado(seriematriculado);
+		aluno1.setNomeEscola(nomeescola);
 		
 		
+		for (int pos = 1; pos <= 4; pos++) {
+			String nomeDisciplina = JOptionPane.showInputDialog("Nome da disciplina" +pos+ " ?");
+			String notaDisciplina = JOptionPane.showInputDialog("Nota da disciplina" +pos+ " ?");
+			
+			Disciplina disciplina = new Disciplina();
+			disciplina.setDisciplina(nomeDisciplina);
+			disciplina.setNota(Double.valueOf(notaDisciplina));
+		}
+		
+		int escolha = JOptionPane.showConfirmDialog(null,"Deseja Remover alguma Disciplina? ");
+		
+		if(escolha==0) {
+			String disciplinaRemover = JOptionPane.showInputDialog("Qual a disciplina 1, 2, 3 ou 4");
+			aluno1.getDisciplinas().remove(Integer.valueOf(disciplinaRemover).intValue() -1);
+		}
 		
 		System.out.println(aluno1.toString()); /* Descricao do Objeto na memoria */
 		System.out.println("Media do aluno= " + aluno1.getMediaNota());
-		System.out.println("Resultado= " + aluno1.getAlunoAprovado());
+		System.out.println("Resultado= " + aluno1.getAlunoAprovado2()); 
 		
 		
 		
