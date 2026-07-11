@@ -73,11 +73,14 @@ public class PrimeiraClasseJava {
 		
 		for (Aluno aluno : alunos) {
 			
+			if(aluno.getNome().equalsIgnoreCase("eu")) {
 			System.out.println(aluno.toString()); /* Descricao do Objeto na memoria */
 			System.out.println("Media do aluno= " + aluno.getMediaNota());
 			System.out.println("Resultado= " + aluno.getAlunoAprovado2());
 			System.out.println(aluno.getDisciplinas());
 			System.out.println("--------------------------------------------");
+			break;
+			}
 		}
 		
 		
