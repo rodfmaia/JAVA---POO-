@@ -1,5 +1,8 @@
 package cursojava.executavel;
 
+import java.util.ArrayList;
+import java.util.List;
+
 import javax.swing.JOptionPane;
 
 import cursojava.classes.Aluno;
@@ -9,11 +12,16 @@ public class PrimeiraClasseJava {
 
 	/* Main e um metodo auto executavel em java */
 	public static void main(String[] args) {
-
+		List<Aluno> alunos = new ArrayList<Aluno>();
+		
+		
+		for (int qtd = 1 ; qtd <= 2; qtd ++) {
+			
+		
 		/* new Aluno() e uma instancia (criacao de objeto) */
 		/* aluno1 e uma referencia para o objeto aluno */
 
-		String nome = JOptionPane.showInputDialog("Qual o nome do aluno?");/*
+		String nome = JOptionPane.showInputDialog("Qual o nome do aluno"+ qtd + " ?");/*
 		String idade = JOptionPane.showInputDialog("Qual a idade?");
 		String dataNascimento = JOptionPane.showInputDialog("Data de Nascimento:");
 		String rg = JOptionPane.showInputDialog("RG: ");
@@ -58,10 +66,22 @@ public class PrimeiraClasseJava {
 				continuarRemover = JOptionPane.showConfirmDialog(null, "Continuar a remover?");
 			}
 		}
+		
+		alunos.add(aluno1);
+		
+		}
+		
+		for (Aluno aluno : alunos) {
+			
+			System.out.println(aluno.toString()); /* Descricao do Objeto na memoria */
+			System.out.println("Media do aluno= " + aluno.getMediaNota());
+			System.out.println("Resultado= " + aluno.getAlunoAprovado2());
+			System.out.println(aluno.getDisciplinas());
+			System.out.println("--------------------------------------------");
+		}
+		
+		
 
-		System.out.println(aluno1.toString()); /* Descricao do Objeto na memoria */
-		System.out.println("Media do aluno= " + aluno1.getMediaNota());
-		System.out.println("Resultado= " + aluno1.getAlunoAprovado2());
-
+	
 	}
 }
