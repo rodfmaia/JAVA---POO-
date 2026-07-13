@@ -5,6 +5,7 @@ import java.util.List;
 
 import javax.swing.JOptionPane;
 
+
 import cursojava.classes.Aluno;
 import cursojava.classes.Disciplina;
 
@@ -44,7 +45,7 @@ public class PrimeiraClasseJava {
 		aluno1.setSerieMatriculado(seriematriculado);
 		aluno1.setNomeEscola(nomeescola);*/
 
-		for (int pos = 1; pos <= 4; pos++) {
+		for (int pos = 1; pos <= 1; pos++) {
 			String nomeDisciplina = JOptionPane.showInputDialog("Nome da disciplina" + pos + " ?");
 			String notaDisciplina = JOptionPane.showInputDialog("Nota da disciplina" + pos + " ?");
 
@@ -71,30 +72,38 @@ public class PrimeiraClasseJava {
 		
 		}
 		
-		for (Aluno aluno : alunos) {
+		for (int pos = 0; pos < alunos.size(); pos++) {
+			
+			Aluno aluno = alunos.get(pos);
 			
 			if(aluno.getNome().equalsIgnoreCase("eu")) {
+				Aluno trocar = new Aluno();
+				trocar.setNome("Aluno foi trocado");
 				
-				alunos.remove(aluno);
-				break;
-			} else {
-				System.out.println(aluno.toString()); /* Descricao do Objeto na memoria */
-				System.out.println("Media do aluno= " + aluno.getMediaNota());
-				System.out.println("Resultado= " + aluno.getAlunoAprovado2());
-				System.out.println(aluno.getDisciplinas());
-				System.out.println("--------------------------------------------");
+				Disciplina disciplina = new Disciplina();
+				disciplina.setDisciplina("Matematica");
+				disciplina.setNota(96);
+				
+				trocar.getDisciplinas().add(disciplina);
+				
+				alunos.set(pos, trocar);
+				aluno = alunos.get(pos);
+			}
+			
+			System.out.println("-------------------------------------------------");
+			System.out.println("Aluno = " + aluno.getNome());
+			System.out.println("Média do aluno = " + aluno.getMediaNota());
+			System.out.println("Resultado = " + aluno.getAlunoAprovado2());
+			System.out.println("-------------------------------------------------");
+			
+			for (int posd = 0; posd < aluno.getDisciplinas().size(); posd ++) {
+				Disciplina disc = aluno.getDisciplinas().get(posd);
+				System.out.println(" Materia = " + disc.getDisciplina() + " Nota = " + disc.getNota());
+				
 			}
 		}
 		
-		for(Aluno aluno : alunos) {
-			System.out.println("Alunos que sobraram na lista:");
-			System.out.println(aluno.getNome());
-			System.out.println("Suas materias são:");
-			for(Disciplina disciplina : aluno.getDisciplinas()) {
-				System.out.println(disciplina.getDisciplina());
-			}
-			
-		}
+		
 
 	
 	}
