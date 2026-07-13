@@ -15,6 +15,17 @@ public class PrimeiraClasseJava {
 
 	/* Main e um metodo auto executavel em java */
 	public static void main(String[] args) {
+		
+		
+		String login = JOptionPane.showInputDialog("Informe o login");
+		String senha = JOptionPane.showInputDialog("Informe a senha");
+		
+		if(login.equalsIgnoreCase("Admin") && senha.equalsIgnoreCase("Admin123")) {
+			
+		
+		
+		
+		
 		List<Aluno> alunos = new ArrayList<Aluno>();
 		
 		HashMap<String, List<Aluno>> maps = new HashMap<String, List<Aluno>>();
@@ -108,7 +119,8 @@ public class PrimeiraClasseJava {
 		for (Aluno aluno : maps.get(StatusAluno.REPROVADO)) {
 			System.out.println(aluno.getNome() + " Resultado = " + aluno.getAlunoAprovado2() + " com Media = " + aluno.getMediaNota());
 		
+			}
+		
 		}
-	
 	}
 }
